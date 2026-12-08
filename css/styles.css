@@ -1,0 +1,11 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h3, h4 {
+  font-weight: bold;
+}
+
+.section {
+  margin-top: 40px;
+}
